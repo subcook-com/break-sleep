@@ -1,0 +1,103 @@
+THIRD-PARTY LICENSE NOTICES
+Break & Sleep software (version 1.0.0)
+
+This distribution includes the following third-party open-source components. All of them are distributed under the permissive MIT and/or Apache License 2.0 terms.
+
+================================================================================
+1. Rust runtime (std, core, alloc)
+================================================================================
+Source: https://www.rust-lang.org/
+License: MIT License / Apache License 2.0 (at the user's option)
+
+Copyright (c) The Rust Project Developers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+2. windows-rs (crates windows, windows-core, windows-implement,
+   windows-interface, windows-result, windows-strings, windows-targets)
+================================================================================
+Source: https://github.com/microsoft/windows-rs
+License: MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+3. serde, serde_core, serde_derive, serde_json
+================================================================================
+Source: https://github.com/serde-rs/serde and https://github.com/serde-rs/json
+License: MIT License / Apache License 2.0 (at the user's option)
+
+Copyright (c) Erick Tryzelaar, David Tolnay and contributors to serde and serde_json
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+4. Other dependencies (included only in the build toolchain or transitively
+   alongside serde_json)
+================================================================================
+- itoa (https://github.com/dtolnay/itoa) — MIT / Apache-2.0, Copyright (c) David Tolnay
+- memchr (https://github.com/BurntSushi/memchr) — Unlicense / MIT, Copyright (c) Andrew Gallant
+- zmij (https://github.com/dtolnay/zmij) — MIT, Copyright (c) David Tolnay
+- proc-macro2, quote, syn, unicode-ident — MIT / Apache-2.0, used only at build
+  time (serde_derive) and not included in the final application.
+
+The full text of the Apache License 2.0 is available at:
+https://www.apache.org/licenses/LICENSE-2.0
+
+================================================================================
+5. Note
+================================================================================
+The application does not contain third-party DLLs, fonts, or media files
+distributed under other terms. The icons and installer banners were created
+specifically for this project (see scripts/make-assets.py).

@@ -1,0 +1,6 @@
+27925dc3d3ee7e36c4d1d58566ac2fd01559ac8031550c9e533f6a6627501687  BreakSleep-1.0.0-Setup.msi
+d0784ba8b1aaed69a09abd84e82af552177add795e5a4a869579cf8776261de9  BreakSleep-1.0.0-macos-universal.zip
+a40f0045849b63296b5e4004a85c97192c7a7fec880e28a8ea7c46b70fa2ec16  BreakSleep-1.0.0-linux-amd64.deb
+3cc75852ea723e5a4764a5058e45d52c1e3265548b211f783bd9dcd75842ee8d  BreakSleep-1.0.0-linux-amd64.tar.gz
+5e7b149306aabe34614e6febf35ee4c80034d24d8d653506af660e89df07a398  BreakSleep-1.0.0-linux-arm64.deb
+1b58ff53c44abafccd53fcc8b391b7d73add67c6df8a229d39610a37b86cb668  BreakSleep-1.0.0-linux-arm64.tar.gz

@@ -1,0 +1,20 @@
+END USER LICENSE AGREEMENT (EULA)
+Break & Sleep software (version 1.0.0)
+Home page: https://subcook.com/break-sleep/
+
+1. Subject of the Agreement
+Break & Sleep is a Windows utility that displays a full-screen break screensaver with a countdown and the "Time to Sleep" bedtime screen to help you finish working at the computer on time.
+
+2. Terms of Use
+The software is provided for personal and commercial use on an "AS IS" basis, without any express or implied warranties of error-free operation, fitness for a particular purpose or absence of interference.
+
+3. Privacy and Data Processing
+The software runs entirely locally on your computer, does not use the Internet and does not send any data to external servers. Settings are stored only in the config.json file on your computer.
+
+4. Restrictions and Important Warnings
+- During the break screen, keyboard and mouse input is blocked until the countdown ends. Do not start a break during important operations that must not be interrupted.
+- The "Time to Sleep" bedtime screen does not block input and is closed with a hotkey (Ctrl + Shift + Q by default).
+- The author and copyright holders are not liable for any direct or indirect damage resulting from the use of or inability to use the software.
+
+5. Third-Party Open-Source Components
+The software includes open-source components (the Rust runtime, the windows-rs, serde and serde_json libraries and their dependencies). All copyrights to these components belong to their respective owners. Full license texts and copyright notices are provided in the THIRD_PARTY_LICENSES.txt file in the program installation folder.
